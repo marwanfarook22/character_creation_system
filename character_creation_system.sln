@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "character_creation_system", "character_creation_system\character_creation_system.csproj", "{C1A3E3E6-B88E-4945-8C05-BB5BFA552910}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "character_system_Test", "character_system_Test\character_system_Test.csproj", "{B8CE2377-B094-4D8E-AFC3-7DBDA155DA09}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C1A3E3E6-B88E-4945-8C05-BB5BFA552910}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1A3E3E6-B88E-4945-8C05-BB5BFA552910}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1A3E3E6-B88E-4945-8C05-BB5BFA552910}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1A3E3E6-B88E-4945-8C05-BB5BFA552910}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B8CE2377-B094-4D8E-AFC3-7DBDA155DA09}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B8CE2377-B094-4D8E-AFC3-7DBDA155DA09}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B8CE2377-B094-4D8E-AFC3-7DBDA155DA09}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B8CE2377-B094-4D8E-AFC3-7DBDA155DA09}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {411C17E7-B698-4925-8536-B53888DEFB24}
+	EndGlobalSection
+EndGlobal
