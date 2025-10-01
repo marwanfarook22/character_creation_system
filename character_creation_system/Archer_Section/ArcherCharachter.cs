@@ -9,7 +9,7 @@ public class ArcherCharachter : CharacterCreation
 
         ConsoleTableBuilder.From(ArcherColliction(CharchterResult))
             .AddColumn("combatants", "Skilks")
-    .WithTitle("Warrior", ConsoleColor.Black, ConsoleColor.White)
+    .WithTitle("Archer", ConsoleColor.Black, ConsoleColor.White)
     .WithFormat(ConsoleTableBuilderFormat.Alternative)
     .ExportAndWriteLine();
     }
@@ -19,8 +19,8 @@ public class ArcherCharachter : CharacterCreation
         return new List<List<string>>()
     {
         new List<string>() { archer.Weapon(), archer.CombatSkills() },
-        new List<string>() { archer.Shiled(), archer.DefensiveSkills() },
-        new List<string>() { archer.Arrmor(), archer.SpecialSkills() }
+        new List<string>() { archer.Shield(), archer.DefensiveSkills() },
+        new List<string>() { archer.Armor(), archer.SpecialSkills() }
     };
 
 

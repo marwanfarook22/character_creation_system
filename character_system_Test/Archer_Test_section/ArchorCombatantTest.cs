@@ -32,7 +32,7 @@ public class ArcherCombatantTests
     public void Armor_ShouldReturnLeatherArmor()
     {
         // Act
-        var result = _archer.Arrmor();
+        var result = _archer.Armor();
 
         // Assert
         result.Should().Be("Leather Armor (medium defense, high mobility)");
@@ -42,7 +42,7 @@ public class ArcherCombatantTests
     public void Shield_ShouldReturnQuiver()
     {
         // Act
-        var result = _archer.Shiled();
+        var result = _archer.Shield();
 
         // Assert
         result.Should().Be("Quiver (increased ammunition)");
@@ -90,8 +90,8 @@ public class ArcherCombatantTests
     {
         // Act & Assert
         _archer.Weapon().Should().NotBeNullOrEmpty();
-        _archer.Arrmor().Should().NotBeNullOrEmpty();
-        _archer.Shiled().Should().NotBeNullOrEmpty();
+        _archer.Armor().Should().NotBeNullOrEmpty();
+        _archer.Shield().Should().NotBeNullOrEmpty();
         _archer.CombatSkills().Should().NotBeNullOrEmpty();
         _archer.DefensiveSkills().Should().NotBeNullOrEmpty();
         _archer.SpecialSkills().Should().NotBeNullOrEmpty();

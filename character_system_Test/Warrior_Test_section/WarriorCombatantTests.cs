@@ -15,7 +15,7 @@ public class WarriorCombatantTests
     public void Armor_ShouldReturnHeavyPlateArmor()
     {
         // Act
-        var result = _warrior.Arrmor();
+        var result = _warrior.Armor();
 
         // Assert
         result.Should().Be("Heavy Plate Armor(maximum defense)");
@@ -45,7 +45,7 @@ public class WarriorCombatantTests
     public void Shield_ShouldReturnTowerShield()
     {
         // Act
-        var result = _warrior.Shiled();
+        var result = _warrior.Shield();
 
         // Assert
         result.Should().Be("Tower Shield(additional protection)");
@@ -82,10 +82,10 @@ public class WarriorCombatantTests
     public void AllMethods_ShouldReturnNonEmptyStrings()
     {
         // Act & Assert
-        _warrior.Arrmor().Should().NotBeNullOrEmpty();
+        _warrior.Armor().Should().NotBeNullOrEmpty();
         _warrior.CombatSkills().Should().NotBeNullOrEmpty();
         _warrior.DefensiveSkills().Should().NotBeNullOrEmpty();
-        _warrior.Shiled().Should().NotBeNullOrEmpty();
+        _warrior.Shield().Should().NotBeNullOrEmpty();
         _warrior.SpecialSkills().Should().NotBeNullOrEmpty();
         _warrior.Weapon().Should().NotBeNullOrEmpty();
     }

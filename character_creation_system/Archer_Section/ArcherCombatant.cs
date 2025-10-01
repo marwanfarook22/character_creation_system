@@ -2,9 +2,9 @@
 {
     public string Weapon() => "Longbow (ranged physical damage)";
 
-    public string Arrmor() => "Leather Armor (medium defense, high mobility)";
+    public string Armor() => "Leather Armor (medium defense, high mobility)";
 
-    public string Shiled() => "Quiver (increased ammunition)";
+    public string Shield() => "Quiver (increased ammunition)";
 
     public string CombatSkills() => "Precision Shot (critical hit chance)";
 

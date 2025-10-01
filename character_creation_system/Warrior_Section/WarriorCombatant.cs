@@ -2,13 +2,13 @@
 
 public class WarriorCombatant : ICombatant
 {
-    public string Arrmor() => "Heavy Plate Armor(maximum defense)";
+    public string Armor() => "Heavy Plate Armor(maximum defense)";
 
     public string CombatSkills() => "Berserker Rage (increases attack power)";
 
     public string DefensiveSkills() => "Shield Block (reduces incoming damage)";
 
-    public string Shiled() => "Tower Shield(additional protection)";
+    public string Shield() => "Tower Shield(additional protection)";
 
     public string SpecialSkills() => "Charge Attack (high damage single strike)";
 

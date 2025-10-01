@@ -24,8 +24,8 @@ public class WarriorCharachter : CharacterCreation
         return new List<List<string>>()
         {
          new List<string>() { combatant.Weapon() ,combatant.CombatSkills() },
-         new List<string>() { combatant.Shiled() ,combatant.DefensiveSkills() },
-         new List<string>() { combatant.Arrmor() ,combatant.SpecialSkills() },
+         new List<string>() { combatant.Shield() ,combatant.DefensiveSkills() },
+         new List<string>() { combatant.Armor() ,combatant.SpecialSkills() },
         };
     }
 }
